@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T20:55:45.863651+05:30",
+  "updated_at": "2026-12-18T01:20:14.696593+05:30",
   "source": "GitHub Actions / Yahoo Finance + Public GIFT Nifty",
   "market_status": {
     "india": "CLOSED",
@@ -8,8 +8,8 @@
   "india": {
     "nifty": {
       "value": 25662.55078125,
-      "change": 16.30078125,
-      "change_pct": 0.063560096505344,
+      "change": 17.150390625,
+      "change_pct": 0.06687511352432285,
       "timestamp": "2026-12-17T15:25:00+05:30"
     },
     "sensex": {
@@ -21,22 +21,22 @@
   },
   "us_markets": {
     "dow": {
-      "value": 48527.76171875,
-      "change": -16.95703125,
-      "change_pct": -0.03493074362491688,
-      "timestamp": "2026-12-17T10:25:00-05:00"
+      "value": 48896.8203125,
+      "change": 1.62890625,
+      "change_pct": 0.0033314242221971213,
+      "timestamp": "2026-12-17T14:50:00-05:00"
     },
     "sp500": {
-      "value": 7126.47998046875,
-      "change": -4.18994140625,
-      "change_pct": -0.05875943567933417,
-      "timestamp": "2026-12-17T10:20:00-05:00"
+      "value": 7181.77001953125,
+      "change": -0.08984375,
+      "change_pct": -0.0012509816636696591,
+      "timestamp": "2026-12-17T14:50:00-05:00"
     },
     "nasdaq": {
-      "value": 24127.068359375,
-      "change": 5.556640625,
-      "change_pct": 0.023036038079982113,
-      "timestamp": "2026-12-17T10:25:00-05:00"
+      "value": 24379.775390625,
+      "change": -0.240234375,
+      "change_pct": -0.0009853741633980562,
+      "timestamp": "2026-12-17T14:50:00-05:00"
     }
   },
   "gift_nifty": {
@@ -46,6 +46,6 @@
     "status": "UNAVAILABLE",
     "source": "Public feed",
     "signal": "GIFT Nifty public feed temporarily unavailable",
-    "updated_at": "2026-12-17T20:55:45.861800+05:30"
+    "updated_at": "2026-12-18T01:20:14.694880+05:30"
   }
 }
