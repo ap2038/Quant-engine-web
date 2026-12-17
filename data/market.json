@@ -1,42 +1,42 @@
 {
-  "updated_at": "2026-12-17T14:20:50.582460+05:30",
+  "updated_at": "2026-12-17T20:55:45.863651+05:30",
   "source": "GitHub Actions / Yahoo Finance + Public GIFT Nifty",
   "market_status": {
-    "india": "OPEN",
-    "us": "CLOSED"
+    "india": "CLOSED",
+    "us": "OPEN"
   },
   "india": {
     "nifty": {
-      "value": 25649.80078125,
-      "change": -2.94921875,
-      "change_pct": -0.011496696260637762,
-      "timestamp": "2026-12-17T14:20:00+05:30"
+      "value": 25662.55078125,
+      "change": 16.30078125,
+      "change_pct": 0.063560096505344,
+      "timestamp": "2026-12-17T15:25:00+05:30"
     },
     "sensex": {
-      "value": 83535.1328125,
-      "change": 23.0390625,
-      "change_pct": 0.02758769594373156,
-      "timestamp": "2026-12-17T14:05:00+05:30"
+      "value": 83527.40625,
+      "change": 10.296875,
+      "change_pct": 0.012329060568605499,
+      "timestamp": "2026-12-17T15:25:00+05:30"
     }
   },
   "us_markets": {
     "dow": {
-      "value": 47899.12109375,
-      "change": -64.390625,
-      "change_pct": -0.13424918796099972,
-      "timestamp": "2026-12-16T15:55:00-05:00"
+      "value": 48527.76171875,
+      "change": -16.95703125,
+      "change_pct": -0.03493074362491688,
+      "timestamp": "2026-12-17T10:25:00-05:00"
     },
     "sp500": {
-      "value": 6969.89990234375,
-      "change": -15.2802734375,
-      "change_pct": -0.2187527458558547,
-      "timestamp": "2026-12-16T15:55:00-05:00"
+      "value": 7126.47998046875,
+      "change": -4.18994140625,
+      "change_pct": -0.05875943567933417,
+      "timestamp": "2026-12-17T10:20:00-05:00"
     },
     "nasdaq": {
-      "value": 23429.27734375,
-      "change": -82.55859375,
-      "change_pct": -0.35113631266167067,
-      "timestamp": "2026-12-16T15:55:00-05:00"
+      "value": 24127.068359375,
+      "change": 5.556640625,
+      "change_pct": 0.023036038079982113,
+      "timestamp": "2026-12-17T10:25:00-05:00"
     }
   },
   "gift_nifty": {
@@ -46,6 +46,6 @@
     "status": "UNAVAILABLE",
     "source": "Public feed",
     "signal": "GIFT Nifty public feed temporarily unavailable",
-    "updated_at": "2026-12-17T14:20:50.580517+05:30"
+    "updated_at": "2026-12-17T20:55:45.861800+05:30"
   }
 }
