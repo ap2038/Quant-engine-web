@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26T03:29:23.367209+05:30",
+  "updated_at": "2026-12-26T07:31:37.597174+05:30",
   "source": "GitHub Actions / Yahoo Finance + Public GIFT Nifty",
   "market_status": {
     "india": "CLOSED",
-    "us": "AFTER-HOURS"
+    "us": "CLOSED"
   },
   "india": {
     "nifty": {
@@ -46,6 +46,6 @@
     "status": "UNAVAILABLE",
     "source": "Public feed",
     "signal": "GIFT Nifty public feed temporarily unavailable",
-    "updated_at": "2026-12-26T03:29:23.365451+05:30"
+    "updated_at": "2026-12-26T07:31:37.595355+05:30"
   }
 }
