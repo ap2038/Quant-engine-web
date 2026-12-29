@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-29T04:15:59.482579+05:30",
+  "updated_at": "2026-12-29T09:55:19.399185+05:30",
   "source": "GitHub Actions / Yahoo Finance + Public GIFT Nifty",
   "market_status": {
-    "india": "CLOSED",
-    "us": "AFTER-HOURS"
+    "india": "OPEN",
+    "us": "CLOSED"
   },
   "india": {
     "nifty": {
-      "value": 25351.900390625,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "timestamp": "2026-12-28T15:25:00+05:30"
+      "value": 25402.30078125,
+      "change": 2.05078125,
+      "change_pct": 0.008073862461976944,
+      "timestamp": "2026-12-29T09:55:00+05:30"
     },
     "sensex": {
-      "value": 82479.21875,
-      "change": -2.0625,
-      "change_pct": -0.0025005673635836168,
-      "timestamp": "2026-12-28T15:25:00+05:30"
+      "value": 82594.4765625,
+      "change": -1.0234375,
+      "change_pct": -0.0012390959555963477,
+      "timestamp": "2026-12-29T09:40:00+05:30"
     }
   },
   "us_markets": {
@@ -46,6 +46,6 @@
     "status": "UNAVAILABLE",
     "source": "Public feed",
     "signal": "GIFT Nifty public feed temporarily unavailable",
-    "updated_at": "2026-12-29T04:15:59.480862+05:30"
+    "updated_at": "2026-12-29T09:55:19.398091+05:30"
   }
 }
